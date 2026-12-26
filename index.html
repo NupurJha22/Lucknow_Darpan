@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lucknow Darpan — Lucknow aur Uttar Pradesh ki local khabrein.">
+  <title>Lucknow Darpan — शहर की खबर, शहर की आवाज़</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-ribbon">
+    <div class="shell ribbon-inner">
+      <span class="edition">लखनऊ संस्करण</span>
+      <span id="todayDate">शनिवार, 26 दिसंबर 2026</span>
+      <div class="ribbon-actions">
+        <button class="text-btn" id="languageBtn">ENGLISH</button>
+        <button class="text-btn" id="epaperBtn">ई-पेपर</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <button class="menu-btn" id="menuBtn" aria-label="मेन्यू">☰</button>
+      <div class="brand">
+        <div class="brand-mark">LD</div>
+        <div>
+          <h1>Lucknow Darpan</h1>
+          <p>शहर की खबर, शहर की आवाज़</p>
+        </div>
+      </div>
+      <div class="weather">
+        <span class="weather-icon">☀</span>
+        <div><strong>24°C</strong><small>Lucknow · साफ़</small></div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" id="mainNav">
+    <div class="shell nav-inner">
+      <a class="active" href="#top">होम</a>
+      <a href="#lucknow">लखनऊ</a>
+      <a href="#up">उत्तर प्रदेश</a>
+      <a href="#politics">राजनीति</a>
+      <a href="#crime">अपराध</a>
+      <a href="#education">शिक्षा</a>
+      <a href="#jobs">रोजगार</a>
+      <a href="#business">व्यापार</a>
+      <a href="#sports">खेल</a>
+      <a href="#entertainment">मनोरंजन</a>
+      <button class="search-btn" id="searchBtn" aria-label="खोजें">⌕</button>
+    </div>
+  </nav>
+
+  <div class="search-panel" id="searchPanel">
+    <div class="shell search-inner">
+      <input id="searchInput" type="search" placeholder="खबर खोजें..." aria-label="खबर खोजें">
+      <button id="closeSearch">बंद करें</button>
+    </div>
+  </div>
+
+  <main id="top">
+    <div class="breaking shell">
+      <span class="breaking-label"><i></i> लाइव अपडेट</span>
+      <div class="ticker"><div id="tickerTrack">
+        <a href="#article">लखनऊ में यातायात व्यवस्था को लेकर नई पहल पर चर्चा</a>
+        <span>•</span>
+        <a href="#article">गोमती नगर में नागरिक सुविधाओं को बेहतर बनाने की तैयारी</a>
+        <span>•</span>
+        <a href="#article">विश्वविद्यालयों में प्रवेश प्रक्रिया पर महत्वपूर्ण अपडेट</a>
+      </div></div>
+    </div>
+
+    <section class="lead-grid shell" id="lucknow">
+      <article class="lead-story" data-search="lucknow traffic gomti nagar यातायात लखनऊ">
+        <a href="#article" class="image-wrap">
+          <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1200&q=85" alt="लखनऊ के ऐतिहासिक भवन">
+          <span class="category">लखनऊ</span>
+        </a>
+        <div class="lead-copy">
+          <h2><a href="#article">लखनऊ में यातायात व्यवस्था को लेकर नई पहल: प्रमुख चौराहों पर बदलेगा ट्रैफिक प्रबंधन</a></h2>
+          <p>शहर की भीड़भाड़ कम करने और यातायात सुगम बनाने के लिए स्थानीय स्तर पर एक व्यापक योजना पर विचार किया जा रहा है।</p>
+          <div class="meta"><span>लखनऊ संवाददाता</span><span>12 मिनट पहले</span></div>
+        </div>
+      </article>
+
+      <div class="secondary-stories">
+        <article class="card-story" data-search="gomti nagar civic facilities नागरिक सुविधा">
+          <a href="#article" class="image-wrap"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=700&q=82" alt="शहर का आधुनिक निर्माण"></a>
+          <div><span class="category">नागरिक सुविधाएँ</span><h3><a href="#article">गोमती नगर में नागरिक सुविधाओं को बेहतर बनाने की तैयारी</a></h3><div class="meta">28 मिनट पहले</div></div>
+        </article>
+        <article class="card-story" data-search="university admission education छात्र शिक्षा">
+          <a href="#article" class="image-wrap"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=82" alt="छात्र विश्वविद्यालय परिसर में"></a>
+          <div><span class="category">शिक्षा</span><h3><a href="#article">विश्वविद्यालयों में प्रवेश प्रक्रिया को लेकर महत्वपूर्ण अपडेट</a></h3><div class="meta">46 मिनट पहले</div></div>
+        </article>
+        <article class="card-story" data-search="jobs internship छात्र रोजगार internship">
+          <a href="#article" class="image-wrap"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=82" alt="टीम बैठक"></a>
+          <div><span class="category">रोजगार</span><h3><a href="#article">छात्रों के लिए रोजगार और इंटर्नशिप के नए अवसर</a></h3><div class="meta">1 घंटे पहले</div></div>
+        </article>
+      </div>
+
+      <aside class="latest">
+        <div class="section-title"><h2>ताज़ा खबरें</h2><a href="#">सब देखें</a></div>
+        <ol>
+          <li><time>10:42</time><a href="#article">शहर के प्रमुख इलाकों में विकास कार्यों की समीक्षा</a></li>
+          <li><time>10:15</time><a href="#article">चौक और अमीनाबाद में बाजारों की साफ-सफाई अभियान</a></li>
+          <li><time>09:58</time><a href="#article">इंदिरा नगर में सामुदायिक स्वास्थ्य शिविर की तैयारी</a></li>
+          <li><time>09:40</time><a href="#article">चारबाग स्टेशन पर यात्रियों की सुविधा पर विशेष फोकस</a></li>
+          <li><time>09:12</time><a href="#article">अलीगंज की साप्ताहिक विकास बैठक में शामिल होंगे अधिकारी</a></li>
+        </ol>
+        <div class="newsletter">
+          <h3>सुबह की खबरें</h3><p>हर सुबह टॉप हेडलाइंस सीधे अपने इनबॉक्स में पाएं।</p>
+          <form id="newsletterForm"><input type="email" placeholder="ईमेल पता" required><button>जॉइन करें</button></form>
+          <small id="newsletterMsg"></small>
+        </div>
+      </aside>
+    </section>
+
+    <section class="news-section shell" id="up">
+      <div class="section-heading"><h2>उत्तर प्रदेश</h2><a href="#">और देखें →</a></div>
+      <div class="three-col">
+        <article class="story-block" data-search="uttar pradesh governance government उत्तर प्रदेश"><img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=900&q=82" alt="भारत का ऐतिहासिक स्मारक"><span class="category">सरकार</span><h3><a href="#article">राज्य के जिलों में शहरी सेवाओं को मजबूत करने की तैयारी</a></h3><p>नागरिक सुविधाओं और स्थानीय विकास योजनाओं की नियमित समीक्षा की जाएगी।</p></article>
+        <article class="story-block" data-search="exams education university उत्तर प्रदेश परीक्षा"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=82" alt="परीक्षा की तैयारी"><span class="category">परीक्षा</span><h3><a href="#article">शैक्षणिक संस्थानों में प्रवेश और परीक्षा अपडेट जारी</a></h3><p>छात्रों को आधिकारिक नोटिस और समय-सीमा पर नजर रखने की सलाह।</p></article>
+        <article class="story-block" data-search="infrastructure development उत्तर प्रदेश विकास"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=82" alt="निर्माण और इंफ्रास्ट्रक्चर"><span class="category">विकास</span><h3><a href="#article">क्षेत्रीय कनेक्टिविटी और बुनियादी ढांचे पर फोकस</a></h3><p>नई परियोजनाओं से आम लोगों की यात्रा और सेवाओं में सुविधा की उम्मीद।</p></article>
+      </div>
+    </section>
+
+    <section class="feature-band" id="education">
+      <div class="shell feature-inner">
+        <div class="feature-copy"><span class="category">शिक्षा डेस्क</span><h2>कैम्पस की ताज़ा खबरें, छात्र के काम की</h2><p>विश्वविद्यालय, कॉलेज, परीक्षा, छात्रवृत्ति और करियर से जुड़ी विश्वसनीय जानकारी।</p><a class="outline-btn" href="#">पूरा पढ़ें</a></div>
+        <div class="feature-card">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=85" alt="विश्वविद्यालय का परिसर">
+          <div><span>सैंटर ऑफ कैंपस</span><h3>छात्रों के लिए इंटर्नशिप और प्लेसमेंट पर विशेष गाइड</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lower-grid shell">
+      <div id="crime" class="crime-list">
+        <div class="section-heading"><h2>अपराध और सुरक्षा</h2><a href="#">और देखें →</a></div>
+        <article><span class="square"></span><div><span class="category">पब्लिक सेफ्टी</span><h3><a href="#article">यातायात नियमों को लेकर जागरूकता अभियान का नया चरण</a></h3><p>दोपहर की व्यस्त अवधि में विशेष निगरानी और जागरूकता की योजना।</p></article>
+        <article><span class="square"></span><div><span class="category">लखनऊ</span><h3><a href="#article">बुजुर्ग नागरिकों के लिए सुरक्षा सलाह जारी</a></h3><p>समुदाय की सहभागिता से स्थानीय सुरक्षा व्यवस्था को मजबूत करने का प्रयास।</p></article>
+      </div>
+
+      <div class="photo-gallery">
+        <div class="section-heading"><h2>फोटो गैलरी</h2><a href="#">देखें सभी →</a></div>
+        <div class="gallery-grid">
+          <a href="#"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=700&q=82" alt="भारत का ऐतिहासिक स्थल"><span>शहर की विरासत</span></a>
+          <a href="#"><img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=700&q=82" alt="स्थानीय सांस्कृतिक कार्यक्रम"><span>सांस्कृतिक धरोहर</span></a>
+          <a href="#"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=82" alt="सार्वजनिक कार्यक्रम"><span>सिटी इवेंट्स</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section shell" id="sports">
+      <div class="section-heading"><h2>वीडियो न्यूज़</h2><a href="#">सभी वीडियो →</a></div>
+      <div class="video-grid">
+        <article><div class="video-thumb"><img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=82" alt="वीडियो न्यूज़"><button>▶</button><span>04:21</span></div><h3>लखनऊ के नए विकास कार्यों पर क्या है जमीनी हाल</h3></article>
+        <article><div class="video-thumb"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=82" alt="छात्र"><button>▶</button><span>03:08</span></div><h3>छात्रों के लिए करियर और स्किल ट्रेनिंग की जानकारी</h3></article>
+        <article><div class="video-thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=82" alt="तकनीक"><button>▶</button><span>05:36</span></div><h3>डिजिटल सुविधा से कैसे बदलेगा स्थानीय अनुभव</h3></article>
+      </div>
+    </section>
+
+    <section class="epaper shell" id="epaper">
+      <div class="epaper-cover"><div class="paper-page"><span>LUCKNOW DARPAN</span><h3>आज का ई-पेपर</h3><div class="paper-lines"></div></div></div>
+      <div class="epaper-copy"><span class="category">डिजिटल संस्करण</span><h2>आज का ई-पेपर पढ़ें</h2><p>सुबह 26 दिसंबर का पूरा अख़बार पढ़ें या डाउनलोड करें।</p><div class="epaper-actions"><button id="readPaper">अख़बार पढ़ें</button><button class="download" id="downloadPaper">डाउनलोड PDF</button></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-grid">
+      <div><div class="footer-brand">Lucknow Darpan</div><p>शहर की खबर, शहर की आवाज़</p></div>
+      <div><h3>न्यूज़ सेक्शन</h3><a href="#lucknow">लखनऊ</a><a href="#up">उत्तर प्रदेश</a><a href="#crime">अपराध</a><a href="#education">शिक्षा</a></div>
+      <div><h3>हमारे बारे में</h3><a href="#">हमारा परिचय</a><a href="#">संपर्क करें</a><a href="#">विज्ञापन</a><a href="#">संपादकीय नीति</a></div>
+      <div><h3>कानूनी</h3><a href="#">गोपनीयता नीति</a><a href="#">नियम व शर्तें</a><p class="demo-note">यह एक डेमो न्यूज़ पोर्टल है। प्रस्तुत खबरें प्रदर्शनी के लिए हैं।</p></div>
+    </div>
+    <div class="shell copyright">© 2026 Lucknow Darpan · Concept Demo</div>
+  </footer>
+
+  <div class="modal" id="articleModal" aria-hidden="true">
+    <div class="modal-card"><button class="modal-close" id="modalClose">×</button><span class="category">लखनऊ</span><h2>लखनऊ में यातायात व्यवस्था को लेकर नई पहल पर चर्चा</h2><p class="modal-meta">लखनऊ संवाददाता · 26 दिसंबर 2026 · अपडेट 10:42</p><img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1100&q=85" alt="लखनऊ"><p>यह एक नमूना फीचर है, जिसे वेब पोर्टल के विज़ुअल प्रस्तुतीकरण के लिए तैयार किया गया है। यहां दिखाई गई स्थिति और विवरण वास्तविक समय की पुष्टि किए गए समाचार नहीं हैं।</p><p>स्थानीय समाचार पोर्टल की यह डेमो प्रस्तुति पाठकों को पढ़ने का अनुभव देती है और भविष्य में डेटा आधारित समाचार प्रबंधन के लिए तैयार की जा सकती है।</p></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
